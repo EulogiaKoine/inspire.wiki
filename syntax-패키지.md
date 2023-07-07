@@ -47,7 +47,7 @@ Object.defineProperty(Food.prototype, "eaten", {
 })
 
 function Banana(){
-    Food.call("바나나")
+    Food.call(this, "바나나")
 }
 
 inherits(Banana, Food) // 상속
