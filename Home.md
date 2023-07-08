@@ -132,3 +132,5 @@ module.exports = funtion(parentPath, r_inspire, globalObject){
     }
 }
 ```
+
+[test](https://github.com/EulogiaKoine/inspire/wiki/syntax-%ED%8C%A8%ED%82%A4%EC%A7%80)
