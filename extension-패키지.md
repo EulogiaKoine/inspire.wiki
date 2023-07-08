@@ -1,4 +1,4 @@
-# 🎇 koine.extension
+# 🎇 extension
 RhinoJS 및 메신저봇의 내장 클래스 기능을 확장(보완)한다.
 
 <br>
