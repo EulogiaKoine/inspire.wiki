@@ -53,7 +53,7 @@ RhinoJS 및 메신저봇의 내장 클래스 기능을 확장(보완)한다.
 const arr = [{ test: 0 }]
 
 const copy = Object.deepCopy(arr)
-copy[0].test === arr[0].test // false
+copy[0] === arr[0] // false
 ```
 
 
