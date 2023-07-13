@@ -356,6 +356,13 @@ shake와 동일하지만, 원본을 바꾸지 않고 얕은 복사본을 반환�
 ### Array.prototype.count(value)
 &nbsp;배열에 포함된 value와 **일치(===)** 하는 요소의 개수를 반환한다.
 
+#### example_
+```javascript
+const arr = [1,2,2,3,3,3,4,4,4,4]
+arr.count(3) // 3
+arr.count(5) // 0
+```
+
 <br>
 
 ### Array.prototype.counts(values[])
@@ -369,11 +376,15 @@ shake와 동일하지만, 원본을 바꾸지 않고 얕은 복사본을 반환�
 
 &nbsp;한 번의 순회에서 모든 값을 검사하기에 시간복잡도는 ***O(n)***. 개수를 검사해야할 값이 여럿이라면 똑같이 선형 탐색으로 ***O(n)*** 만큼이 걸리는 **count**보다 효율적이다.
 
-&nbsp;*참고: Map을 모르는 사람들을 위해.
+#### example_
 ```javascript
-let counts = [1,2,3,4,5,1,2,3,1].counts([1,3,5])
+const arr = [1,2,3,4,5,1,2,3,1]
+
+let counts = arr.counts([1,3,5])
 counts.get(1) // 3
 counts.get(3) // 2
 counts.get(5) // 1
 counts.get('1') // 0
+
+arr.counts().get(2) // 2
 ```
