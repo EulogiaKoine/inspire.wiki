@@ -61,4 +61,4 @@ function test() {
 &nbsp;
 
 ## evaluate
-[자세한 설명](./evaluate/README.md)
+[자세한 설명](https://github.com/EulogiaKoine/inspire/wiki/op.evaluate)
