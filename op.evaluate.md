@@ -147,5 +147,5 @@ evaluate.room.push("방2")
 &nbsp;프로필 해시코드를 설정하여 사용자를 제한합니다. hash 배열 속성을 이용합니다. room과 마찬가지로 참조가 유지되어야 하기 때문에 **반드시** 메서드를 이용해서 수정해야 합니다.
 
 ```javascript
-evaluate.hash(1234567890)
+evaluate.hash.push(1234567890)
 ```
