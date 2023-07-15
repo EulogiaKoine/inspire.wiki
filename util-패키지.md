@@ -28,4 +28,4 @@ new Promise((res, rej) => {
 log // ["Promise 테스트", "resolved successfully"]
 ```
 
-&nbsp;참고로, 슬프지만 문법 자체가 필요한 async, await은 사용하실 수 없습니다.
+&nbsp;참고로, 슬프지만 문법 자체가 필요한 async, await는 사용하실 수 없습니다.
