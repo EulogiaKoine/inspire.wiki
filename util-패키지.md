@@ -13,6 +13,8 @@
 #### [copyright](https://github.com/taylorhakes/promise-polyfill)
 #### [Promise란?](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 
+&nbsp;참고로, 슬프지만 문법 자체가 필요한 async, await은 사용하실 수 없습니다.
+
 ##### example
 ```javascript
 const log = []
