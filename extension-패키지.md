@@ -1,4 +1,4 @@
-# 🎇 extension
+# 🎇 koine.extension
 RhinoJS 및 메신저봇의 내장 클래스 기능을 확장(보완)한다.
 
 <br>
@@ -10,6 +10,7 @@ RhinoJS 및 메신저봇의 내장 클래스 기능을 확장(보완)한다.
 - [Date](#date)
 - [Math](#math)
 - [Array](#array)
+- [FileStream](#filestream)
 
 <br>
 <br>
@@ -53,7 +54,7 @@ RhinoJS 및 메신저봇의 내장 클래스 기능을 확장(보완)한다.
 const arr = [{ test: 0 }]
 
 const copy = Object.deepCopy(arr)
-copy[0] === arr[0] // false
+copy[0].test === arr[0].test // false
 ```
 
 
@@ -356,13 +357,6 @@ shake와 동일하지만, 원본을 바꾸지 않고 얕은 복사본을 반환�
 ### Array.prototype.count(value)
 &nbsp;배열에 포함된 value와 **일치(===)** 하는 요소의 개수를 반환한다.
 
-#### example_
-```javascript
-const arr = [1,2,2,3,3,3,4,4,4,4]
-arr.count(3) // 3
-arr.count(5) // 0
-```
-
 <br>
 
 ### Array.prototype.counts(values[])
@@ -376,15 +370,60 @@ arr.count(5) // 0
 
 &nbsp;한 번의 순회에서 모든 값을 검사하기에 시간복잡도는 ***O(n)***. 개수를 검사해야할 값이 여럿이라면 똑같이 선형 탐색으로 ***O(n)*** 만큼이 걸리는 **count**보다 효율적이다.
 
-#### example_
+&nbsp;*참고: Map을 모르는 사람들을 위해.
 ```javascript
-const arr = [1,2,3,4,5,1,2,3,1]
-
-let counts = arr.counts([1,3,5])
+let counts = [1,2,3,4,5,1,2,3,1].counts([1,3,5])
 counts.get(1) // 3
 counts.get(3) // 2
 counts.get(5) // 1
 counts.get('1') // 0
+```
 
-arr.counts().get(2) // 2
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+## FileStream
+&nbsp;간단한데 구현해서 쓰기 귀찮았던 것들
+
+- [exists()](#existspath)
+- [isDirectory()](#isdirectorypath)
+- [readObject()](#readobjectpath)
+- [writeObject()](#writeobjectpath-data)
+
+&nbsp;
+
+### exists(path)
+&nbsp;path 경로의 파일/폴더가 존재하는지 여부를 반환한다.
+```javascript
+FileStream.exists('/storage/emulated/0/test')
+```
+
+&nbsp;
+
+### isDirectory(path)
+&nbsp;path 경로에 일치하는 디렉토리의 존재 여부를 반환한다. false일 경우 파일이 존재하지 않을 수도 있다.
+```javascript
+FileStream.isDirectory(path)
+```
+
+&nbsp;
+
+### readObject(path)
+&nbsp;JSON 문자열로 구성된 파일을 객체로 읽어온다.
+```javascript
+/** @returns {!string} */
+FileStream.readObject('path')
+```
+
+&nbsp;
+
+### writeObject(path, data)
+&nbsp;data를 JSON 문자열로 변환해서 경로에 저장한다.
+```javascript
+FileStream.writeObject('path', {a:1})
 ```
