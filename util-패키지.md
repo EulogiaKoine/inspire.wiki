@@ -119,7 +119,7 @@ const work = {
 }
 
 work.task('arg')
-// 'thread_name' 스레드에서 this=work 상태로 살행됨
+// 'thread_name' 스레드에서 this=work 상태로 실행됨
 ```
 &nbsp;name이라는 이름의 스레드가 존재하지 않을 때 사용 시 **오류**를 발생시킵니다.
 
