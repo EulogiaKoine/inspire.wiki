@@ -20,7 +20,7 @@
 &nbsp;
 
 &nbsp;***Chat*** 객체는 기본적으로 아래의 속성을 지닙니다.
-```javascript
+```typescript
 packageName: string = 알림을 받은 패키지명
 isKakaoChat: boolean = 알림이 '카카오톡'의 '채팅'인지 여부
 ```
@@ -80,7 +80,7 @@ function onNotificationPosted(sbn, sm){
 }
 ```
 
-&nbsp;단, 레거시의 경우(만) 자바스크립트가 익숙하지 않은 분들을 위한 ***respond()*** 정적 메서드를 지원합니다. 대신 약간 느립니다(초보는 무시해도 될 정도).
+&nbsp;단, 레거시의 경우(만) 자바스크립트가 익숙하지 않은 분들을 위한 ***respond()*** 정적 메서드를 지원합니다. 대신 약간 느립니다(소규모 봇은 무시해도 될 정도).
 ```javascript
 function responseFix(room, msg, sender, isGroupChat, replier, imageDB, packageName, isMultiChat, isMention, userId){
     // 카톡 채팅이 올 시 작동하는 부분
