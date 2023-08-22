@@ -211,7 +211,7 @@ ThreadManager.list() // ["thread_name"]
 const txt_file = new File('file_path')
 
 // JSON 파일 객체 생성
-const json_file = new File('file_path.json')
+const json_file = new File('file_path.json', true)
 ```
 
 &nbsp;
